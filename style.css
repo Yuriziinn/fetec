@@ -1,0 +1,61 @@
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #cbb499;
+}
+
+h1 {
+    color: #fff4e3;
+}
+
+.game-area {
+    display: flex;
+    flex-direction: column; /* Coloca o tabuleiro acima das peças */
+    align-items: center;
+    gap: 30px;
+}
+
+#puzzle-board {
+    width: 600px;
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    border: 3px solid #666;
+}
+
+.slot {
+    width: 150px; /* 600px / 4 = 150px */
+    height: 150px;
+    border: 1px dashed #ccc;
+    box-sizing: border-box;
+}
+
+#pieces-container {
+    /* Define o layout para duas linhas horizontais */
+    width: 620px; /* Largura para acomodar 4 peças e o espaço entre elas */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+}
+
+.tile {
+    width: 150px; /* Tamanho da peça */
+    height: 150px;
+    border: 1px solid #fff;
+    cursor: grab;
+    box-sizing: border-box;
+    background-size: 600px 600px; /* Ajusta o tamanho da imagem de fundo */
+}
+
+#reset-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
